@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+dist
+__pycache__
+.pytest_cache
+.venv
+*.pyc
+.DS_Store
+*.egg-info
+.cursor
+terminals
