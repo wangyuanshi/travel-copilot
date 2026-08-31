@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "安装 Python 依赖",
+      "type": "shell",
+      "command": "python -m pip install -r gateway/requirements.txt",
+      "windows": {
+        "command": ".venv\\Scripts\\python.exe -m pip install -r gateway\\requirements.txt",
+      },
+      "osx": {
+        "command": ".venv/bin/python -m pip install -r gateway/requirements.txt"
+      },
+      "linux": {
+        "command": ".venv/bin/python -m pip install -r gateway/requirements.txt"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "安装前端依赖",
+      "type": "shell",
+      "command": "npm install",
+      "options": {
+        "cwd": "${workspaceFolder}/web"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

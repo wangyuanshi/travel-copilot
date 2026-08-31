@@ -1,0 +1,7 @@
+{
+  "python.analysis.extraPaths": ["${workspaceFolder}/gateway"],
+  "python.testing.pytestEnabled": true,
+  "python.testing.cwd": "${workspaceFolder}/gateway",
+  "python.testing.pytestArgs": ["-q"],
+  "debug.internalConsoleOptions": "neverOpen"
+}

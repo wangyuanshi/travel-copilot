@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "调试：AI 网关 (FastAPI)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "app.main:app",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "18766"
+      ],
+      "cwd": "${workspaceFolder}/gateway",
+      "justMyCode": true,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "调试：工作台 (Next.js)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm run dev",
+      "cwd": "${workspaceFolder}/web"
+    },
+    {
+      "name": "调试：浏览器打开工作台",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://127.0.0.1:43123",
+      "webRoot": "${workspaceFolder}/web"
+    },
+    {
+      "name": "调试：网关单测",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-q"],
+      "cwd": "${workspaceFolder}/gateway",
+      "justMyCode": true,
+      "console": "integratedTerminal"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "全栈调试（网关 + 工作台）",
+      "configurations": [
+        "调试：AI 网关 (FastAPI)",
+        "调试：工作台 (Next.js)"
+      ],
+      "stopAll": true
+    }
+  ]
+}

@@ -4,6 +4,10 @@
 
 Java 侧（案件状态机、RBAC、PDF/Excel 导出）由业务同事负责；演示台只用来把六个人工闸门跑通。
 
+## 在自己电脑上用 VS Code 调试
+
+云端的 `/workspace` 不在你硬盘上。请先把仓库 clone 到本机，再按 **[docs/LOCAL_VSCODE.md](docs/LOCAL_VSCODE.md)** 安装依赖并用 F5 全栈调试。
+
 ## 快速开始
 
 需要 Python 3.11+ 与 Node 20+。
