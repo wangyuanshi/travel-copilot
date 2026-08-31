@@ -10,3 +10,7 @@ __pycache__
 *.egg-info
 .cursor
 terminals
+dist/
+
+web/AGENTS.md
+web/CLAUDE.md

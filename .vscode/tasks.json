@@ -6,7 +6,7 @@
       "type": "shell",
       "command": "python -m pip install -r gateway/requirements.txt",
       "windows": {
-        "command": ".venv\\Scripts\\python.exe -m pip install -r gateway\\requirements.txt",
+        "command": ".venv\\Scripts\\python.exe -m pip install -r gateway\\requirements.txt"
       },
       "osx": {
         "command": ".venv/bin/python -m pip install -r gateway/requirements.txt"
