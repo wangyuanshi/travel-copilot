@@ -456,6 +456,6 @@ class CaseRecord(BaseModel):
 
 
 class DemoCaseCreate(BaseModel):
-    intake_text: str
+    intake_text: str = ""
     title: str | None = None
     preset_id: str | None = None

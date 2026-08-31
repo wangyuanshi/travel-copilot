@@ -232,8 +232,10 @@ def create_case(body: DemoCaseCreate):
         preset = next((p for p in PRESETS if p["id"] == body.preset_id), None)
         if not preset:
             raise HTTPException(404, "preset not found")
-        intake = preset["intake"]
+        intake = intake or preset["intake"]
         title = title or preset["title"]
+    if not intake.strip():
+        raise HTTPException(400, "intake_text or preset_id required")
     rec = store.create_case(title or "未命名咨询", intake)
     return rec
 

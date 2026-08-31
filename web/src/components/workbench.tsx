@@ -22,15 +22,17 @@ export function Workbench({ caseId }: { caseId: string }) {
   const [customerName, setCustomerName] = useState("");
   const [fillId, setFillId] = useState("");
   const [fillAmt, setFillAmt] = useState("");
-  const [hotelMargin, setHotelMargin] = useState("15");
+  const [hotelMargin, setHotelMargin] = useState("22");
   const [active, setActive] = useState(0);
 
   async function load() {
     const data = await api.get(`/demo/cases/${caseId}`);
     setRec(data);
     setCustomerName(data.customer?.name || "");
-    if (data.margin_overrides?.hotel) {
+    if (data.margin_overrides?.hotel != null) {
       setHotelMargin(String(Math.round(data.margin_overrides.hotel * 100)));
+    } else {
+      setHotelMargin("22");
     }
   }
 

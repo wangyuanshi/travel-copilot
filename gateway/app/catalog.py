@@ -248,6 +248,9 @@ TICKETS: list[dict] = [
     {"id": "pudacuo", "name": "普达措国家公园", "city": "香格里拉", "adult": 258, "child": 130},
     {"id": "hutiao", "name": "虎跳峡观景", "city": "香格里拉", "adult": 65, "child": 30},
     {"id": "dali-old-town", "name": "大理古城维护费", "city": "大理", "adult": 0, "child": 0},
+    {"id": "xizhou-shuanglang", "name": "喜洲 / 双廊（无门票）", "city": "大理", "adult": 0, "child": 0},
+    {"id": "dukezong", "name": "独克宗古城", "city": "香格里拉", "adult": 0, "child": 0},
+    {"id": "lijiang-old-town", "name": "丽江古城", "city": "丽江", "adult": 0, "child": 0},
     {"id": "shuhe", "name": "束河古镇", "city": "丽江", "adult": 0, "child": 0},
     {"id": "potala", "name": "布达拉宫", "city": "拉萨", "adult": 200, "child": 100},
     {"id": "jokhang", "name": "大昭寺", "city": "拉萨", "adult": 85, "child": 40},
@@ -270,12 +273,12 @@ WEB_PRICES: list[dict] = [
 ]
 
 DEFAULT_MARGINS = {
-    "hotel": 0.15,
-    "vehicle": 0.20,
-    "guide": 0.20,
+    "hotel": 0.22,
+    "vehicle": 0.22,
+    "guide": 0.22,
     "ticket": 0.25,
-    "meal": 0.18,
-    "other": 0.18,
+    "meal": 0.22,
+    "other": 0.22,
 }
 
 AUDITOR = {
